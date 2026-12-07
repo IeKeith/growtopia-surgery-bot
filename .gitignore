@@ -1,0 +1,4 @@
+__pycache__/
+bot/learned/
+bot/runs/
+*.log

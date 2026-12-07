@@ -1,0 +1,5 @@
+opencv-python
+numpy<2
+pywin32
+mss
+rapidocr-onnxruntime
